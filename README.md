@@ -4,12 +4,12 @@ I'm moving into **IT support / service desk**, working towards **identity and ac
 
 **What I work with:** Active Directory · Microsoft 365 / Entra ID · Windows Server 2022 · Windows 11 · Jira Service Management · DNS / DHCP · NTFS permissions · Linux log analysis · Python basics
 
-**Projects:** all my labs and write-ups are in **[cyber-field-notes](https://github.com/alijama2333/cyber-field-notes)**:
+**Projects:** all my labs and write-ups are in **[it-support-labs](https://github.com/alijama2333/it-support-labs)**:
 
-- 🖥️ [Active Directory Home Lab](https://github.com/alijama2333/cyber-field-notes/tree/main/ad-home-lab): domain build, user lifecycle, groups and file permissions
-- ☁️ [Microsoft 365 Administration Lab](https://github.com/alijama2333/cyber-field-notes/tree/main/m365-lab): users, licences, MFA, leavers and Conditional Access
-- 🎫 [IT Service Desk Ticketing Project](https://github.com/alijama2333/cyber-field-notes/tree/main/ticketing): a ticket's full lifecycle in Jira Service Management
-- 🔍 [Incident investigations](https://github.com/alijama2333/cyber-field-notes/tree/main/mission-reports): Linux auth-log analysis and formal reports
+- 🖥️ [Active Directory Home Lab](https://github.com/alijama2333/it-support-labs/tree/main/ad-home-lab): domain build, user lifecycle, groups and file permissions
+- ☁️ [Microsoft 365 Administration Lab](https://github.com/alijama2333/it-support-labs/tree/main/m365-lab): users, licences, MFA, leavers and Conditional Access
+- 🎫 [IT Service Desk Ticketing Project](https://github.com/alijama2333/it-support-labs/tree/main/ticketing): a ticket's full lifecycle in Jira Service Management
+- 🔍 [Incident investigations](https://github.com/alijama2333/it-support-labs/tree/main/mission-reports): Linux auth-log analysis and formal reports
 
 **Currently learning:** SC-900 and a hybrid identity lab (AD synced to Entra ID)
 
