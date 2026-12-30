@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi, I'm Ali 👋
 
-<!--
-**alijama2333/alijama2333** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm moving into **IT support / service desk**, working towards **identity and access management (IAM)** and cloud security. I'm studying for an **MSc in Computer Science** at the University of Liverpool and build hands-on labs to practise real support work.
 
-Here are some ideas to get you started:
+**What I work with:** Active Directory · Windows Server 2022 · Windows 11 · Jira Service Management · DNS / DHCP · NTFS permissions · Linux log analysis · Python basics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Projects:** all my labs and write-ups are in **[cyber-field-notes](https://github.com/alijama2333/cyber-field-notes)**:
+
+- 🖥️ [Active Directory Home Lab](https://github.com/alijama2333/cyber-field-notes/tree/main/ad-home-lab): domain build, user lifecycle, groups and file permissions
+- 🎫 [IT Service Desk Ticketing Project](https://github.com/alijama2333/cyber-field-notes/tree/main/ticketing): a ticket's full lifecycle in Jira Service Management
+- 🔍 [Incident investigations](https://github.com/alijama2333/cyber-field-notes/tree/main/mission-reports): Linux auth-log analysis and formal reports
+
+**Currently learning:** Microsoft 365 / Entra ID administration and SC-900
+
+📫 [LinkedIn](https://www.linkedin.com/in/ali-jama-aa2a4037a)
